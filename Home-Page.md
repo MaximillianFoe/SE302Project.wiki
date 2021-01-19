@@ -19,3 +19,5 @@ Yes of course. Because absence of team power we couldn't finish some of the func
 
 ***
 
+[How Can I Use This Program? (Help File)](https://github.com/MaximillianFoe/SE302Project/wiki/How-to-Use%3F)
+
