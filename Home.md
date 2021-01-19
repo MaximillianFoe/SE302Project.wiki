@@ -13,3 +13,9 @@ It's main purpose is downloading syllabus info for desired course from IEU site.
 * You can see the list of what courses you download and double click them for open it.
 
 ***
+
+**Are there planned functions for future?**
+Yes of course. Because absence of team power we couldn't finish some of the functions like create a new syllabus from scratch. But good news, **we know how to do it** so it's planned for future releases!
+
+***
+
